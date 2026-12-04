@@ -9,22 +9,29 @@ from PIL import Image, ImageDraw, ImageFont
 DATE_LINE = "Thursday, 3 December 2026"
 MASTHEAD = "THE WORLD TODAY"
 KICKER = "WORLD NEWS  ·  DAILY BRIEFING"
-EDITION = "Evening edition"
+EDITION = "Final edition"
 FOOTER = "36 stories  ·  Thursday, 3 December 2026"
 
 LEAD = {
     "tag": "EUROPE · WAR",
-    "headline": "Russian barrage kills 24 across Ukraine",
+    "headline": "Third day of strikes: 33 dead across Ukraine",
     "facts": [
-        "Kyiv: 10 dead, 59 injured Wed; German embassy damaged",
-        "Thu: Obolon mall strike kills 4; 88 drones launched, 76 downed",
-        "Kharkiv bus station: 6 dead. NATO warns war could spread",
+        "Thu: Kyiv shopping mall strike kills 5; city mourns Friday",
+        "Three days of attacks: 33 dead, 217 injured (UN)",
+        "German embassy damaged Wed; Berlin summons Russian envoy",
     ],
-    "stat_big": "24",
-    "stat_small": "killed across Ukraine\non Wednesday",
+    "stat_big": "33",
+    "stat_small": "killed in three days\nof strikes (UN)",
 }
 
 CARDS = [
+    {
+        "tag": "AMERICA · TECH",
+        "headline": "Huang admits chips smuggled to China",
+        "fact": "Three-hour Senate grilling Thu; board subpoena floated, Nvidia -0.8%.",
+        "accent": (176, 42, 30),
+        "icon": "chart",
+    },
     {
         "tag": "SOUTH ASIA · POLITICS",
         "headline": "India clears a bigger parliament",
@@ -35,7 +42,7 @@ CARDS = [
     {
         "tag": "ASIA · DIPLOMACY",
         "headline": "Kim ends historic China state visit",
-        "fact": "Beijing confirms visit ended Thu; Tianjin port and dairy tour, train home.",
+        "fact": "Tianjin port and dairy tour Thu, train home; ties to a 'new higher stage'.",
         "accent": (176, 42, 30),
         "icon": "train",
     },
@@ -48,17 +55,10 @@ CARDS = [
     },
     {
         "tag": "MIDDLE EAST · ENERGY",
-        "headline": "Hormuz mines lift Brent to $95.53",
-        "fact": "Five tankers hit mines in two days; Gulf flows back above 80% of pre-war levels.",
+        "headline": "Tanker explodes; Brent slips to $92.94",
+        "fact": "Thu blast is 150th Hormuz attack; oil closes -2.5% as US stocks rise.",
         "accent": (20, 110, 105),
         "icon": "tanker",
-    },
-    {
-        "tag": "BUSINESS · OBITUARY",
-        "headline": "Warren Buffett dies at 96",
-        "fact": "Oracle of Omaha ran Berkshire for 56 years; tributes pour in after Tuesday death.",
-        "accent": (70, 90, 120),
-        "icon": "chart",
     },
 ]
 
@@ -66,35 +66,35 @@ CARDS = [
 # A few wordings shortened only to fit the column; numbers, names and
 # places are unchanged from the verified research list.
 WIRE = [
-    ("WASHINGTON", "Senate passes Epstein files bill unanimously"),
-    ("WASHINGTON", "Nvidia lawyer 'contradicted' Huang, lawmakers say"),
+    ("WASHINGTON", "White House won't commit to signing Epstein bill"),
     ("WASHINGTON", "Justices sceptical of AR-15-style rifle bans"),
     ("WASHINGTON", "Hasan execution set for Saturday 5 Dec"),
-    ("WASHINGTON", "Trump's 300th federal judge"),
+    ("WASHINGTON", "Trump's 300th federal judge confirmed"),
     ("NEW YORK", "Epstein estate $35m settlement approved"),
     ("LOS ANGELES", "Record storm: 263mm rain, emergency declared"),
     ("SCOTTSDALE", "MLB lockout begins; 2027 season at risk"),
     ("SAN SALVADOR", "563 Barrio 18 leaders face 14,497 charges"),
     ("BRUSSELS", "NATO split on shooting down missiles over Ukraine"),
+    ("PARIS", "Denmark signs French nuclear deterrence pact"),
     ("BERLIN", "Ford to end Cologne car production in 2028"),
     ("LONDON", "UK net migration at 77,000"),
-    ("LONDON", "Petrol prices fall 16p, biggest monthly drop"),
     ("TOKYO", "Alert after China air patrols; jets scrambled"),
     ("TOKYO", "Services PMI 50.9, six-month low; yen near 161"),
     ("SEOUL", "Kospi +2.4%, Nikkei +1.3%; dollar at 21-month high"),
     ("SEOUL", "Record 825tn won budget for chips and defence"),
     ("DHAKA", "Hasina defers return to 31 December"),
-    ("JAYAPURA", "Papua unrest kills 17, incl. 6 children"),
+    ("JAYAPURA", "Papua unrest kills at least 17, incl. 6 children"),
     ("PORT MORESBY", "PNG rejects Bougainville independence 81-25"),
     ("RIYADH", "Houthi missile debris injures 4 at office tower"),
-    ("GAZA", "Floods 20,000 tents; child drowns"),
-    ("BEIRUT", "Hezbollah supporters clash with troops over case"),
-    ("WEST BANK", "Israel raids 6 settler outposts after church fires"),
-    ("KINSHASA", "Ebola: 12,366 cases, 6,082 deaths; vaccine trial"),
-    ("MAURITANIA", "Over 100 feared dead in migrant boat"),
-    ("KHARTOUM", "Blue Nile displaced doubles to 257,020"),
-    ("WASHINGTON", "NSA urges post-quantum switch; 8 tech giants back it"),
-    ("MARKETS", "Bitcoin slips below $57,000, down 54% from peak"),
+    ("GAZA", "Hospitals days from fuel outage; 20,000 tents flooded"),
+    ("BEIRUT", "Hezbollah supporters clash with troops, third day"),
+    ("JERUSALEM", "Eisenkot races Sunday coalition deadline"),
+    ("KHARTOUM", "Drone hits UN guesthouse in Nyala, Darfur"),
+    ("OTTAWA", "Carney: Canada will miss 2030 climate target"),
+    ("PORT-AU-PRINCE", "Haitian, Salvadoran forces retake Carrefour sites"),
+    ("CARACAS", "Gonzalez returns from exile in Spain"),
+    ("MARKETS", "Bitcoin -12% to $52,452, two-year low"),
+    ("WASHINGTON", "Jobless claims 181,000, lowest since 1969"),
     ("OXFORD", "'Slopaganda' named Word of the Year 2026"),
 ]
 # ========================= END STAGE-2 SWAP BLOCK =========================
